@@ -1,0 +1,33 @@
+# Android / Gradle / Kotlin
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+local.properties
+.idea/
+/build/
+app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Python / Backend
+backend/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+backend/uploads/
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
