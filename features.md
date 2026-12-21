@@ -1,4 +1,4 @@
-# The Campus Web: Observed Features (CampusWeb-REA)
+# The Kampus Kapsule: Observed Features (KampusKapsule-)
 
 Based on screenshots of the reference app. Personal details are excluded.
 Rules marked "to verify" must be checked against your college's official criteria.
@@ -35,7 +35,7 @@ Rules marked "to verify" must be checked against your college's official criteri
   - Check: after missing x classes, P / (T + x) must stay >= M
 - If below minimum:
   - Classes needed in a row = ceil((M x T - P) / (1 - M))
-  - Check: after attending y more classes, (P + y) / (T + y) must reach M
+  - Check: after attending y more classes, (P + y) / (T + y) must ch M
 - Margin of 0 shown in amber; negative shown as "classes needed"
 
 ## 4. Marks
@@ -71,7 +71,7 @@ Rules marked "to verify" must be checked against your college's official criteri
 - Exam Time Table
 - Attendance & Marks Updates
 - Faculty Finder
-- Campus Blend
+- Kampus Blend
 - Rides
 
 ## 7. Theming and Gamification (design, not core logic)
